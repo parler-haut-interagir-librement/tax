@@ -1,8 +1,19 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/tax` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.1-alpha - 2026-12-11
+
+### Added
+
+- `TaxExemption`: an exemption verified on a proof — a reseller's registration numbers, a certificate —, the codes it
+  lifts, for the number verified only (`isFor()`, spaces and case aside), from a date until another excluded
+  (`holdsOn()`); `remaining()` drops the exempted rates from a sale made while it holds. `InvalidExemption` refuses a
+  number no proof bears, no code, or a period that ends when it begins.
 
 ## 0.1.0-alpha - 2026-11-11
 
